@@ -8,6 +8,7 @@ def DetectOutlier(df, var):
     Q1 = df[var].quantile(0.25)
     Q3 = df[var].quantile(0.75)
     IQR = Q3 - Q1
+    #hello
     high, low = Q3+1.5*IQR, Q1-1.5*IQR
 
     print("Highest allowed in variable:", var, high)
